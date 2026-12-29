@@ -1,4 +1,4 @@
-import(asm) "strlibq.s"
+import(asm) strlibq/strlibq
 extern char* strcpy(char*, char*);
 long strlen(char* s) {
     long len = 0;
