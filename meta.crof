@@ -1,4 +1,4 @@
-pacname = strlibq
-version = 0.0.2
+pacname = string
+version = 0.0.5
 author = Aditya Fairuz Ramadhani
 srcurl = "https://github.com/Ad1tyzzRamadhani/strlibq"
